@@ -7,6 +7,7 @@ async function readIds() {
 }
 
 // Puzzle 1 SOLUTION
+// Time complexity Θ(n)
 async function puzzle1() {
   try {
     console.time('timer1')
@@ -55,6 +56,7 @@ async function puzzle1() {
 }
 
 // Puzzle one solution BRUTE FORCE
+// Time complexity O(n²)
 async function puzzle1BruteForce() {
   console.time('brute force')
   const idArray = await readIds()
@@ -98,6 +100,7 @@ async function puzzle1BruteForce() {
 }
 
 // Puzzle 2 SOLUTION
+// Time complexity O(n)
 async function puzzle2() {
   try {
     console.time('timer2')
