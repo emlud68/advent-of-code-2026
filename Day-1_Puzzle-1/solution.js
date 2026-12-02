@@ -9,6 +9,7 @@ async function readIds() {
 // Puzzle 1 SOLUTION
 async function puzzle1() {
   try {
+    console.time('timer1')
     const idArray = await readIds()
 
     const idFrequencies = new Map()
@@ -46,6 +47,7 @@ async function puzzle1() {
 
     const answer = top3IDs[0] * top3IDs[1] * top3IDs[2]
     console.log(answer)
+    console.timeEnd('timer1')
     return answer
   } catch (err) {
     console.error(err)
@@ -54,6 +56,7 @@ async function puzzle1() {
 
 // Puzzle one solution BRUTE FORCE
 async function puzzle1BruteForce() {
+  console.time('brute force')
   const idArray = await readIds()
 
   const top3Frequencies = [1, 1, 1]
@@ -91,11 +94,13 @@ async function puzzle1BruteForce() {
 
   const answer = top3IDs[0] * top3IDs[1] * top3IDs[2]
   console.log(answer)
+  console.timeEnd('brute force')
 }
 
 // Puzzle 2 SOLUTION
 async function puzzle2() {
   try {
+    console.time('timer2')
     const idArray = await readIds()
 
     const idFrequencies = new Map()
@@ -133,6 +138,7 @@ async function puzzle2() {
 
     const answer = top3IDs[0] * top3IDs[1] * top3IDs[2]
     console.log(answer)
+    console.timeEnd('timer2')
     return answer
   } catch (err) {
     console.error(err)
