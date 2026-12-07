@@ -27,6 +27,9 @@ function countBarcodeInstructions(barcode) {
     return barcode.length
 }
 
+// Puzzle 1 SOLUTION
+// Time Complexity O(n * m^2) where n is the number of barcodes
+// and m is the number of characters in each barcode.
 async function puzzle1() {
     try {
         console.time('timer1')
@@ -44,6 +47,8 @@ async function puzzle1() {
     }
 }
 
+// Puzzle 2 SOLUTION
+// Time Complexity: O((n * m)^2)
 async function puzzle2() {
     try {
         console.time('timer2')
